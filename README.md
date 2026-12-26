@@ -2,14 +2,14 @@
 📊 Personal Finance Analytics Dashboard
 An interactive Excel-based personal finance tracker and analytics dashboard that turns 1,000+ raw bank/credit-card transactions into a clean, slicer-driven dashboard for tracking income, expenses, and net cash flow.
 
-# ***🎯 Purpose
+# ***🎯 Purpose***
 
 This project was built to practice turning raw, transaction-level financial data into an actionable analytics dashboard — the same workflow used in real-world personal budgeting tools and business finance reporting.
 Specifically, it aims to:
 Track income vs. expenses over time to understand overall cash flow health
 Break spending down by category, payment method, and account to spot where money actually goes
 
-# ***📁 Project Structure
+# ***📁 Project Structure***
 
 personal-finance-dashboard/
 
@@ -21,7 +21,7 @@ personal-finance-dashboard/
 
 └── README.md
 
-# ***✨ Features
+# ***✨ Features***
 
 1.KPI summary cards — Total Income, Total Expense, and Net Cash Flow at a glance
 
@@ -41,7 +41,7 @@ personal-finance-dashboard/
 
 9.One-click Reset button to clear all filters
 
-# ***🚀 How to Use
+# ***🚀 How to Use***
 
 1.Download both .xlsx files.
 
@@ -55,7 +55,7 @@ personal-finance-dashboard/
 
 6.Click Reset on the dashboard to clear all active filters.
 
-# ***🧠 What I Learned
+# ***🧠 What I Learned***
 
 1.Structuring flat transaction data for PivotTable analysis
 
